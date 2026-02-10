@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-parchment text-ink font-serif;
+}
+
+.retro-panel {
+  @apply border-2 border-ink bg-[#fbf4e6] p-4 shadow-[4px_4px_0_0_#2f2214];
+}
+
+.retro-input {
+  @apply w-full border border-ink bg-[#fffaf0] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-burgundy;
+}
+
+.retro-button {
+  @apply border-2 border-ink bg-[#f9dfaa] px-4 py-2 text-sm font-bold uppercase tracking-wide shadow-[3px_3px_0_0_#2f2214] transition hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-none;
+}
